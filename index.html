@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
+    <title>Huyshoes | Giày chính hãng</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
@@ -56,6 +56,7 @@
 
         
     </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -63,15 +64,15 @@
     <div class="sticky-top bg-body-tertiary navbar-expand-lg bg-danger-subtle ">
         <div class="container-fluid">
             <div class="d-flex align-items-center justify-content-between w-100">
-                <a class="navbar-brand " href="index.html"><img src="ChatGPT Image 14_56_29 26 thg 8, 2026.png" class="border border-light-subtle"
+                <a class="navbar-brand " href="index.html"><img src="image/ChatGPT Image 14_56_29 26 thg 8, 2026.png" alt="Huyshoes" class="border border-light-subtle"
                         width="100px"></a>
                 <form role="search" class="d-flex me-2">
                     <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
                     <button class="btn btn-outline-success bg-light" type="submit">Search</button>
                 </form>
                 <div class="d-flex align-items-center">
-                    <a href="login.html" class="btn btn-danger">Đăng nhập</a>
-                    <a href="shoppingcarttest.html" class="btn btn-outline-danger ms-2">Giỏ hàng</a>   
+                    <a id="auth-link" href="login.html" class="btn btn-danger">Đăng nhập</a>
+                    <a href="shoppingcarttest.html" class="btn btn-outline-danger ms-2">Giỏ hàng <span id="cart-count" class="badge rounded-pill bg-light text-danger ms-1">0</span></a>
                 </div>
             </div>
         </div>    
@@ -79,25 +80,25 @@
         <div class="container-fluid ">
             <ul class="nav">
                 <li class="nav-item">
-                    <a class="nav-link" href="menu1.html"><button class="btn shadow btn-danger ">Nike</button></a>
+                    <a class="nav-link" href="category.html?category=Nike"><button class="btn shadow btn-danger ">Nike</button></a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="menu2.html"><button class="btn shadow btn-danger">Adidas</button></a>
+                    <a class="nav-link" href="category.html?category=Adidas"><button class="btn shadow btn-danger">Adidas</button></a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="menu3.html"><button class="btn shadow btn-danger">Asics</button></a>
+                    <a class="nav-link" href="category.html?category=Asics"><button class="btn shadow btn-danger">Asics</button></a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="menu4.html"><button class="btn shadow btn-danger">Puma</button></a>
+                    <a class="nav-link" href="category.html?category=Puma"><button class="btn shadow btn-danger">Puma</button></a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="menu5.html"><button class="btn shadow btn-danger">lacoste</button></a>
+                    <a class="nav-link" href="category.html?category=Lacoste"><button class="btn shadow btn-danger">Lacoste</button></a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="menu6.html"><button class="btn shadow btn-danger">Pickleball</button></a>
+                    <a class="nav-link" href="category.html?category=Pickleball"><button class="btn shadow btn-danger">Pickleball</button></a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="menu7.html"><button class="btn shadow btn-danger">Phụ kiện</button></a>
+                    <a class="nav-link" href="category.html?category=Phụ%20kiện"><button class="btn shadow btn-danger">Phụ kiện</button></a>
                 </li>
             </ul>
         </div>
@@ -110,13 +111,13 @@
         <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="ChatGPT Image 17_18_20 12 thg 9, 2026.png" class="d-block w-100" alt="...">
+                    <img src="image/ChatGPT Image 17_18_20 12 thg 9, 2026.png" class="d-block w-100" alt="Ưu đãi giày chính hãng">
                 </div>
                 <div class="carousel-item">
-                    <img src="ChatGPT Image 17_31_37 12 thg 9, 2026.png" class="d-block w-100" alt="...">
+                    <img src="image/ChatGPT Image 17_31_37 12 thg 9, 2026.png" class="d-block w-100" alt="Bộ sưu tập giày">
                 </div>
                 <div class="carousel-item">
-                    <img src="ChatGPT Image 17_31_46 12 thg 9, 2026.png" class="d-block w-100" alt="...">
+                    <img src="image/ChatGPT Image 17_31_46 12 thg 9, 2026.png" class="d-block w-100" alt="Khám phá sản phẩm mới">
                 </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
@@ -131,7 +132,7 @@
     </div>
     <br>
     <div class="container-fluid mb-4 p-4 ">
-        <div class="parent1 rounded shadow-lg p-3 bg-danger-subtle">
+        <div class="parent1 rounded shadow-lg p-3 bg-danger-subtle" >
             <div class="child1 shadow-lg rounded d-flex flex mb-3 p-2 position-relative bg-light">
                 <div class="tinyblock rounded shadow-lg position-relative bg-danger-subtle"><i
                         class="fa-solid fa-check position-absolute top-50 start-50 translate-middle "></i></div>
@@ -168,127 +169,12 @@
     </div>
 
     <section>
-        <p class="fw-bold fs-1 container-fluid text-danger">Siêu sale</p>
-        <div class="parent container-fluid flex-wrap">
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-asics-game-ff-nam-xam-01.jpeg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Pickleball Tennis Asics Game FF Nam - Xám</p>
-                    <p class="fw-bold text-danger">2.190.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-asics-gel-resolution-x-nu-trang-hong-cam-01.jpg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Pickleball Tennis Asics Game FF Nữ - Trắng Hồng Cam</p>
-                    <p class="fw-bold text-danger">3.290.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-asics-court-ff-3-nu-trang-hong-cam-01.jpg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Pickleball Tennis Asics Court FF 3 Nữ - Trắng Hồng Cam</p>
-                    <p class="fw-bold text-danger">3.990.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-asics-gel-resolution-x-nam-nau-do-01.jpg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Pickleball Tennis Asics Gel Resolution X Nam - Nâu Đỏ</p>
-                    <p class="fw-bold text-danger">3.290.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-asics-gel-resolution-x-nam-nau-do-01.jpg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Pickleball Tennis Asics Solution Speed FF 4 Nữ - Hồng Nâu</p>
-                    <p class="fw-bold text-danger">3.290.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-
-            
+        <div class="parent container-fluid flex-wrap" id="show1">
+            Đang tải sản phẩm...
+        </div>
+              
     </section>
 
-    <section>
-        <p class="fw-bold fs-1 container-fluid text-danger">Flash sale</p>
-        <div class="parent container-fluid flex-wrap">
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-nike-air-zoom-vomero-16-nu-den-trang-01.jpg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Nike Air Zoom Vomero 16 Nữ - Đen Trắng</p>
-                    <p class="fw-bold text-danger">2.190.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-nike-air-zoom-pegasus-40-nam-xanh-duong-01.jpg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Nike Air Zoom Pegasus 40 Nam - Xanh Dương</p>
-                    <p class="fw-bold text-danger">2.390.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-nike-air-zoom-pegasus-40-nam-den-trang-01.jpg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Nike Air Zoom Pegasus 40 Nam - Đen Trắng</p>
-                    <p class="fw-bold text-danger">2.390.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-nike-air-max-bella-tr5-nu-den-hong-01.jpg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Nike Air Max Bella TR 5 Nữ - Đen Hồng</p>
-                    <p class="fw-bold text-danger">1.290.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-            <div class="child shadow-lg rounded mb-3 p-2 position-relative">
-                <span class="badge text-bg-primary position-absolute top-0 start-0">siêu sale</span>
-                <span class="badge text-bg-danger position-absolute top-0 end-0">-3%</span>
-                <a href="shopitemtest.html"><img src="giay-nike-free-rn-nn-nam-trang.01.jpg" class=" container-fluid "></a>
-                <hr>
-                <div class="lh-sm">
-                    <p>Giày Nike Free RN NN Nam - Trắng</p>
-                    <p class="fw-bold text-danger">1.690.000₫</p>
-                    <p>5.0<i class="bi bi-star-fill"></i> | đã bán 100+</p>
-                </div>
-            </div>
-        </div>    
-    </section>
 
     <br>
     <section class="container-fluid rounded shadow-lg p-3 me-3 bg-light">
@@ -340,7 +226,7 @@
             <div class="col-lg-4 text-light">
                 <h2>Huyshoes</h2>
                 <hr>
-                <p class="fw-lighter">Huyshoes là nền tảng mua sắm giày chính hãng hàng đầu Việt Nam với những khách hàng đã tin tưởng và lựa chọn. Cùng với công nghệ hiện đại chúng tôi cam kết mang đến trải nghiệm mua sắm tuyệt vời nhấ</p>
+                <p class="fw-lighter">Huyshoes là nền tảng mua sắm giày chính hãng hàng đầu Việt Nam với những khách hàng đã tin tưởng và lựa chọn. Cùng với công nghệ hiện đại chúng tôi cam kết mang đến trải nghiệm mua sắm tuyệt vời nhất</p>
                 <div class="w-25 p-3 parent mb-3">
                     <i class="fa-brands fa-square-facebook icon"></i>
                     <i class="fa-brands fa-square-twitter icon  "></i>
@@ -380,10 +266,38 @@
             </div>
         </div>
     </div>
+    <button id="toggle" class="btn btn-danger rounded-circle position-fixed bottom-0 end-0 m-4 fs-4"
+          style="width:54px;height:54px;z-index:1000">💬</button>
+
+  <!-- Khung chat -->
+  <div id="panel" class="card position-fixed end-0 shadow d-none"
+       style="bottom:88px;right:24px;width:340px;height:480px;z-index:999">
+    <div class="card-header bg-danger text-white d-flex justify-content-between align-items-center">
+      <div><b>MindX Chatbot</b><br><small id="status">Đang tải...</small></div>
+      <button id="close" class="btn-close btn-close-white"></button>
+    </div>
+
+    <div id="messages" class="card-body overflow-auto d-flex flex-column gap-2 small"></div>
+
+    <div class="px-2 pb-1 d-flex flex-wrap gap-1">
+      <button class="chip btn btn-sm btn-outline-danger rounded-pill">Danh mục?</button>
+      <button class="chip btn btn-sm btn-outline-danger rounded-pill">Rẻ nhất?</button>
+      <button class="chip btn btn-sm btn-outline-danger rounded-pill">Sản Phẩm tốt</button>
+      <button class="chip btn btn-sm btn-outline-danger rounded-pill">Đánh giá cao</button>
+    </div>
+
+    <form id="form" class="card-footer input-group">
+      <input id="input" class="form-control" placeholder="Hỏi về sản phẩm..." autocomplete="off">
+      <button id="send" class="btn btn-danger" disabled>➤</button>
+    </form>
+  </div>
     
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script src="https://kit.fontawesome.com/65776c02fb.js" crossorigin="anonymous"></script>
-     <script src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.js"></script>
+    <script src="java/java.js" ></script>
+   <script src="java/chatbot.js" ></script>
+   <script src="java/auth.js"></script>
+   <script src="java/cart.js"></script>
    
     
 </body>

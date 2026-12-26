@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Danh mục sản phẩm | Huyshoes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="sticky-top">
+        <div class="container-fluid">
+            <div class="d-flex align-items-center justify-content-between w-100">
+                <a class="navbar-brand" href="index.html">
+                    <img src="image/ChatGPT Image 14_56_29 26 thg 8, 2026.png" alt="Huyshoes">
+                </a>
+                <form role="search" class="d-flex me-2">
+                    <input class="form-control me-2" type="search" placeholder="Tìm sản phẩm" aria-label="Tìm sản phẩm">
+                    <button class="btn btn-outline-danger" type="submit">Tìm kiếm</button>
+                </form>
+                <div class="d-flex align-items-center">
+                    <a id="auth-link" href="login.html" class="btn btn-danger">Đăng nhập</a>
+                    <a href="shoppingcarttest.html" class="btn btn-outline-danger ms-2">Giỏ hàng <span id="cart-count" class="badge rounded-pill bg-light text-danger ms-1">0</span></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <nav class="container-fluid" aria-label="Danh mục sản phẩm">
+            <ul class="nav">
+                <li class="nav-item"><a class="nav-link" href="category.html?category=Nike"><span class="btn btn-danger">Nike</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="category.html?category=Adidas"><span class="btn btn-danger">Adidas</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="category.html?category=Asics"><span class="btn btn-danger">Asics</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="category.html?category=Puma"><span class="btn btn-danger">Puma</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="category.html?category=Lacoste"><span class="btn btn-danger">Lacoste</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="category.html?category=Pickleball"><span class="btn btn-danger">Pickleball</span></a></li>
+                <li class="nav-item"><a class="nav-link" href="category.html?category=Phụ%20kiện"><span class="btn btn-danger">Phụ kiện</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+        <a href="index.html" class="text-decoration-none small"><i class="bi bi-arrow-left me-1"></i>Về trang chủ</a>
+        <section class="category-hero my-4">
+            <span class="badge rounded-pill text-bg-light mb-3">Huyshoes • Bộ sưu tập</span>
+            <h1 id="category-title" class="fw-bold">Đang tải danh mục...</h1>
+            <p id="category-description" class="mb-0">Khám phá sản phẩm phù hợp với phong cách của bạn.</p>
+        </section>
+        <div id="category-notice" class="alert d-none" role="status" aria-live="polite"></div>
+        <div id="category-products" class="row g-4" aria-live="polite">
+            <div class="col-12 text-center py-5 text-secondary">Đang tải sản phẩm...</div>
+        </div>
+    </main>
+
+    <footer class="container-fluid bg-danger text-center text-light">
+        <h1>Huyshoes</h1>
+        <p class="mb-0">Giày chính hãng cho mọi hành trình.</p>
+    </footer>
+
+    <script src="java/category.js"></script>
+    <script src="java/auth.js"></script>
+    <script src="java/cart.js"></script>
+</body>
+</html>
